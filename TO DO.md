@@ -1,0 +1,6 @@
+- [ ] Testing if current solution works or not.
+- [ ] Improving code.
+- [ ] Translating/Arabizing the script.
+- [ ] Testing the game.
+- [ ] Publish the patch 
+- [ ] Build a launcher for the patch
