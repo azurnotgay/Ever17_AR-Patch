@@ -4,3 +4,8 @@
 - [ ] Testing the game.
 - [ ] Publish the patch 
 - [ ] Build a launcher for the patch
+- [ ] See what I can do with R11
+- [ ] Test the Solution
+- [ ] Translate/Arabize R11's script
+- [ ] Publish the patch
+- [ ] Add the patch to the launcher
